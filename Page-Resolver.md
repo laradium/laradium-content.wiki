@@ -10,3 +10,6 @@ The config file `config/laradium-content.php` provides you with some options to 
 | custom_uri      | Provides you with an option to define a function name that will return a custom uri |
 | prepend_locale | Adds an iso code to the uri. So the url https://example.com/my-cool-page will become https://example.com/en/my-cool-page |
 | uses | Defines which controller and method will be used to actually resolve the route. |
+
+***
+[Usage ➜](https://github.com/laradium/laradium-content/wiki/Usage)
