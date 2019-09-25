@@ -32,3 +32,6 @@ Class BlogChannel
 }
 ```
 Create a model for the Blog channel where you can specify all your needed columns. Use `->morphTo()` method to add said columns to your channel.
+
+***
+[Creating Widgets ➜](https://github.com/laradium/laradium-content/wiki/Creating-Widgets)
