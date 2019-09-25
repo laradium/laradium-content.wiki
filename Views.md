@@ -17,3 +17,7 @@ Data from the widget model will be available as a collection under the `$widget`
     </div>
 </div>
 ```
+
+
+***
+[Page Resolver ➜](https://github.com/laradium/laradium-content/wiki/Page-Resolver)
