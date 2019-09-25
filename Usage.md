@@ -1,4 +1,4 @@
-Laradium content provides a custom command to help you quickly create new widget:
+Laradium content provides a custom command to help you quickly create new widgets:
 ```
 php artisan laradium:widget AboutUs
 ```
