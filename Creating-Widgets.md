@@ -2,8 +2,7 @@ Laradium content provides a custom command to help you quickly create new widget
 ```
 php artisan laradium:widget AboutUs
 ```
-
-If you want to create a translation model for the widget, add the `--t` flag:
+To simultaneously create a translation model for the widget, add the --t flag:
 ```
 php artisan laradium:widget AboutUs --t
 ```
