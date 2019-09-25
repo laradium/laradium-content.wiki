@@ -46,7 +46,9 @@ class AboutUs extends AbstractWidget
 }
 ```
 
-You can specify your fields under the `fields` method. For all available field methods see [Laradium Wiki](https://github.com/laradium/laradium/wiki/Basic-Fields).
+You can specify your fields under the `fields` method. For all available field methods see [Laradium Wiki Fields section](https://github.com/laradium/laradium/wiki/Basic-Fields).
+
+To use translations in your widget see [Laradium Wiki Translations section](https://github.com/laradium/laradium/wiki/Usage-%7C-Translations).
 
 ***
 [Views ➜](https://github.com/laradium/laradium-content/wiki/Views)
