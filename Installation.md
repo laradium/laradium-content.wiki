@@ -23,7 +23,7 @@ Directory structure should look like this:
 
 ## For global use
 1. Add this to your project repositories list in `composer.json` file:
-```
+```json
 "repositories": [
         {
             "type": "git",
