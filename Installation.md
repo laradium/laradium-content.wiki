@@ -41,7 +41,7 @@ Directory structure should look like this:
 4. Configure `config/laradium.php` file with your preferences.
 5. Add `widgetConstructor` field to your `config/laradium.php` field list.
 ```php
-'widgetConstructor' => \Laradium\Laradium\Content\Base\Fields\WidgetConstructor::class,
+'widgetConstructor' => \Laradium\Laradium\Content\Base\Fields\WidgetConstructor::class
 ```
 
 
