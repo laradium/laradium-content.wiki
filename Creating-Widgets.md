@@ -49,4 +49,4 @@ class AboutUs extends AbstractWidget
 You can specify your fields under the `fields` method. For all available field methods see [Laradium Wiki](https://github.com/laradium/laradium/wiki/Basic-Fields).
 
 ***
-[Page Resolver ➜](https://github.com/laradium/laradium-content/wiki/Page-Resolver)
+[Views ➜](https://github.com/laradium/laradium-content/wiki/Views)
