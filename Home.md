@@ -1,1 +1,2 @@
-Welcome to the laradium-content wiki!
+**Laradium content** is a content module for the [Laradium CMS](https://github.com/laradium/laradium).
+
