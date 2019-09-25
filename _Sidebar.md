@@ -1,6 +1,6 @@
 * [Installation](https://github.com/laradium/laradium-content/wiki/Installation)
 * [Creating Channels](https://github.com/laradium/laradium-content/wiki/Creating-Channels)
 * [Creating Widgets](https://github.com/laradium/laradium-content/wiki/Creating-Widgets)
-* [Views]()
+* [Views](https://github.com/laradium/laradium-content/wiki/Views)
 * [Page Resolver](https://github.com/laradium/laradium-content/wiki/Page-Resolver)
 * [Usage](https://github.com/laradium/laradium-content/wiki/Usage)
