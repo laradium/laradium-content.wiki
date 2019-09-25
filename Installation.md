@@ -43,5 +43,6 @@ Directory structure should look like this:
 ```php
 'widgetConstructor' => \Laradium\Laradium\Content\Base\Fields\WidgetConstructor::class
 ```
-
+***
+[Creating Channels ➜](https://github.com/laradium/laradium-content/wiki/Creating-Channels)
 
